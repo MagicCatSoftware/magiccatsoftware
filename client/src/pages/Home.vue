@@ -27,9 +27,6 @@ Magic Cat Software crafts web & mobile apps that purr—clean code, thoughtful U
 </div>
 </div>
 </div>
-<div class="card" style="padding:22px;display:grid;place-items:center;min-height:280px">
-<img src="/logo.png" alt="Magic Cat" style="width:160px;height:auto;opacity:.95" />
-</div>
 </section>
 </template>
 <script setup>

@@ -1,0 +1,124 @@
+/* ---------- Reset / Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #app { height: 100%; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ---------- Theme tokens ---------- */
+:root{
+  --bg: #f9fafb;
+  --surface: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --brand: #111827;
+  --primary: #111827;
+  --danger: #b91c1c;
+  --radius: 12px;
+  --shadow: 0 2px 10px rgba(0,0,0,.04);
+}
+
+/* ---------- Layout ---------- */
+.container { max-width: 1120px; margin: 0 auto; padding: 24px 16px; }
+.row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.grid { display: grid; gap: 16px; }
+.stack { display: grid; gap: 14px; }
+
+/* ---------- Text utilities ---------- */
+.h1 { font-size: 28px; margin: 6px 0 4px; }
+.h2 { font-size: 22px; margin: 6px 0; }
+.muted { color: var(--muted); }
+.error { color: var(--danger); }
+.strong { font-weight: 600; }
+
+/* ---------- Cards / blocks ---------- */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 14px;
+}
+.card--flat { box-shadow: none; }
+.panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px; }
+
+/* ---------- Forms ---------- */
+.input, .select, .textarea {
+  width: 100%;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  outline: none;
+}
+.input:focus, .select:focus, .textarea:focus { border-color: #cbd5e1; box-shadow: 0 0 0 3px rgba(59,130,246,.15); }
+.textarea { resize: vertical; }
+.label { font-size: 12px; color: var(--muted); }
+.field { display: grid; gap: 6px; }
+.input--title { font-size: 20px; font-weight: 600; }
+.input--date { max-width: 240px; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: #f3f4f6;
+  color: var(--text);
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.btn:hover { filter: brightness(.97); }
+.btn--primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+.btn--danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+.btn--ghost { background: transparent; }
+
+/* ---------- Lists / items ---------- */
+.list { display: grid; gap: 12px; }
+.item {
+  padding: 14px 16px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+.item__main { min-width: 0; }
+.pillbar { display: flex; gap: 8px; flex-wrap: wrap; }
+.pill { border: 1px solid var(--border); border-radius: 999px; padding: 4px 8px; font-size: 12px; }
+
+/* ---------- Tables ---------- */
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { border-bottom: 1px solid var(--border); padding: 8px 6px; text-align: left; }
+.table th { font-weight: 600; color: var(--muted); }
+
+/* Center any routed page and pad it 20px */
+.app-main {
+  /* full width container */
+  width: 100%;
+  /* three columns: left gutter, centered max-width track, right gutter */
+  display: grid;
+  grid-template-columns: 1fr min(1120px, 100%) 1fr;
+}
+
+/* whatever the route renders becomes the centered child */
+.app-main > * {
+  grid-column: 2;      /* force into the middle track */
+  width: 100%;         /* fill the middle track */
+  padding: 20px;       /* exact padding requested */
+  box-sizing: border-box;
+}
+/* ---------- Misc ---------- */
+.no-print { }
+@media print {
+  .no-print { display: none !important; }
+}

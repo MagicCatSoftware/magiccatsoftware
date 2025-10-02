@@ -3,9 +3,9 @@
     <div class="footer__inner container">
       <div class="footer__left">© {{ year }} Magic Cat Software</div>
       <div class="footer__links">
-        <a href="https://github.com/your-org" target="_blank" rel="noreferrer">GitHub</a>
-        <a href="https://x.com/your-handle" target="_blank" rel="noreferrer">X</a>
-        <a href="https://www.linkedin.com/company/your-company/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com/magiccatsoftware" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://x.com/magiccatsoftware" target="_blank" rel="noreferrer">X</a>
+        <a href="https://www.linkedin.com/magiccatsoftware/" target="_blank" rel="noreferrer">LinkedIn</a>
       </div>
     </div>
   </footer>

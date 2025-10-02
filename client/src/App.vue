@@ -1,15 +1,20 @@
 <template>
-  <div class="min-h-screen flex flex-col">
+  <div class="app-shell">
+    <UserBar />
     <NavBar />
-    <main class="router-view-area grow">
+
+    <!-- Centered + padded RouterView area -->
+    <main class="app-main">
       <RouterView />
     </main>
-    <SiteFooter />
+
+    <AppFooter />
   </div>
 </template>
 
 <script setup>
 import { RouterView } from 'vue-router';
+import UserBar from './components/UserBar.vue';
 import NavBar from './components/NavBar.vue';
-import SiteFooter from './components/SiteFooter.vue';
+import AppFooter from './components/SiteFooter.vue';
 </script>
